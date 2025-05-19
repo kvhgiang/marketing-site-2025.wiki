@@ -5,4 +5,5 @@ This project is created by ChatGPT with tech stack:
 * SEO meta tags
 * Responsive & mobile-friendly design
 * Optional: Formspree or Netlify Forms integration
-
+* Analytics: Plausible (Jiang_201092)
+* Form: formspree (Jiang_2010)
